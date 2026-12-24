@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm BlueRocket97
 
-<!--
-**BlueRocket97/BlueRocket97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ship small, ship often. Security engineer.
 
-Here are some ideas to get you started:
+> Hi all! I'm a technical writer. Working mostly in Java. Loves film photography and astronomy. Conversational Portuguese. 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves running. Collecting hobbies faster than time.
+
+**What do you do?**
+I'm a security engineer. Enjoy the process. Based in Dusseldorf, Germany.
+
+**Any fun fact?**
+I think naming things is the hard part.
+
+**What are you working on right now?**
+Learning TypeScript and C; Exploring Linux.
